@@ -1,0 +1,27 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+
+# Build output
+frontend/dist/
+
+# Database (runtime generated)
+backend/progress.db
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large files (textbook PDF, not for repo)
+*.pdf
+
+# Logs
+*.log
